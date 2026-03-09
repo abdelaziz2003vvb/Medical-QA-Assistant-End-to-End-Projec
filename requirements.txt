@@ -1,0 +1,19 @@
+# Medical QA App — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Backend (api.py) ──────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# ── Frontend (app.py) ─────────────────────────────────────────────────────────
+gradio==4.36.1
+requests==2.32.3
+
+# ── Model / ML ────────────────────────────────────────────────────────────────
+transformers==4.44.2
+peft==0.12.0
+bitsandbytes==0.43.1
+accelerate==0.33.0
+torch>=2.1.0          # Install GPU version: pip install torch --index-url https://download.pytorch.org/whl/cu118
+huggingface_hub>=0.22.0

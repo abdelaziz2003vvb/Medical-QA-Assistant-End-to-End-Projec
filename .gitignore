@@ -1,0 +1,54 @@
+# ── Virtual environments ──────────────────────────────────────────────────────
+.pvenv/
+venv/
+.venv/
+env/
+ENV/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── HuggingFace / model cache ────────────────────────────────────────────────
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+model/
+models/
+adapter/
+
+# ── Jupyter / Kaggle notebooks (outputs) ─────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Gradio temp files ─────────────────────────────────────────────────────────
+gradio_cached_examples/
+flagged/
+/tmp/
+
+# ── Environment variables / secrets ──────────────────────────────────────────
+.env
+.env.*
+secrets.json
+*_secret*
+*_token*
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
